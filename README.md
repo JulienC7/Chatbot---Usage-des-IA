@@ -1,24 +1,26 @@
-# Next.js OpenRouter Chat
+# Julius - Chatbot IA avec Mémorisation
 
-Minimal Next.js chat app that proxies to OpenRouter and streams responses (gpt-5.4-nano).
+Application Next.js minimaliste pour un chatbot IA qui utilise OpenRouter, stream les réponses et mémorise les informations utilisateur.
 
-Setup
+## Installation
 
-1. Install dependencies:
+1. Installez les dépendances:
 
 ```bash
 npm install
 ```
 
-2. Start development server:
+2. Démarrez le serveur de développement:
 
 ```bash
 npm run dev
 ```
 
-The app runs at http://localhost:3000
+L'application s'exécute à l'adresse http://localhost:3000
 
-Notes
+## Notes
 
-- The OpenRouter API key is read from `.env.local` via `OPENROUTER_API_KEY`.
-- `.env.local` is included locally in this workspace but is ignored by git via `.gitignore`.
+- La clé API OpenRouter est lue depuis `.env.local` via la variable `OPENROUTER_API_KEY`.
+- `.env.local` est ignoré par git via `.gitignore` pour la sécurité.
+- Les informations utilisateur sont mémorisées dans le localStorage du navigateur.
+- Le chatbot extrait automatiquement les informations personnelles (prénom, âge, ville, emploi, etc.) à partir des messages de l'utilisateur.
