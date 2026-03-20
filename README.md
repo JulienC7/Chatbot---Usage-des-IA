@@ -1,6 +1,6 @@
-# Julius - Chatbot IA avec Mémorisation
+# Julius - Chatbot IA
 
-Application Next.js minimaliste pour un chatbot IA qui utilise OpenRouter, stream les réponses et mémorise les informations utilisateur.
+Application Next.js pour un chatbot IA qui utilise OpenRouter.
 
 ## Installation
 
@@ -15,12 +15,3 @@ npm install
 ```bash
 npm run dev
 ```
-
-L'application s'exécute à l'adresse http://localhost:3000
-
-## Notes
-
-- La clé API OpenRouter est lue depuis `.env.local` via la variable `OPENROUTER_API_KEY`.
-- `.env.local` est ignoré par git via `.gitignore` pour la sécurité.
-- Les informations utilisateur sont mémorisées dans le localStorage du navigateur.
-- Le chatbot extrait automatiquement les informations personnelles (prénom, âge, ville, emploi, etc.) à partir des messages de l'utilisateur.
